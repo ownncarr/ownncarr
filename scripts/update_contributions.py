@@ -17,6 +17,7 @@ END = "<!-- OSS-TRACKER:END -->"
 ROOT = Path(__file__).resolve().parents[1]
 USER = os.getenv("PROFILE_USER", "ownncarr")
 TOKEN = os.getenv("GH_TOKEN", "")
+CUTOFF = date.fromisoformat("2026-12-01")
 NAME_PATTERN = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
 
 
@@ -86,6 +87,10 @@ def normalize(item, kind):
         if item.get("state_reason") not in (None, "completed"):
             return None
         when = item.get("closed_at")
+    if not when:
+        raise ValueError("Missing contribution completion date; preserving README.")
+    if date.fromisoformat(when[:10]) < CUTOFF:
+        return None
     return {"repo": repo, "number": number,
             "url": f"https://github.com/{repo}/{expected_path}/{number}",
             "kind": kind, "when": when or ""}
@@ -99,7 +104,10 @@ def render(items):
         groups[i["repo"]].append(i)
     prs = sum(i["kind"] == "pr" for i in unique.values())
     issues = len(unique) - prs
-    rows = [f"**{len(groups)}** external repositories &nbsp; · &nbsp; "
+    if not groups:
+        return ""
+    rows = ["## Open source contributions", "",
+            f"**{len(groups)}** external repositories &nbsp; · &nbsp; "
             f"**{prs}** merged pull requests &nbsp; · &nbsp; "
             f"**{issues}** completed issues", ""]
     if groups:
@@ -115,9 +123,7 @@ def render(items):
             pr_count = sum(i["kind"] == "pr" for i in entries)
             rows.append(f"| [{repo}](https://github.com/{repo}) | {pr_count} | "
                         f"{len(entries) - pr_count} | {links} |")
-    else:
-        rows.append("No qualifying public contributions yet.")
-    rows.extend(["", "<sub>Automatically updated daily. Public repositories outside my own account only. "
+    rows.extend(["", "<sub>Automatically updated daily. Contributions completed since December 1, 2026 (UTC), in public repositories outside my own account only. "
                  "Issues are those I authored or was assigned to and that were closed as completed; "
                  "this does not necessarily mean I personally implemented the fix.</sub>"])
     return "\n".join(rows)
@@ -130,16 +136,17 @@ def replace_section(readme, body):
     if END not in rest:
         raise ValueError("Tracker markers are out of order.")
     _, after = rest.split(END, 1)
-    return before + START + "\n" + body + "\n" + END + after
+    section = body + "\n" if body else ""
+    return before + START + "\n" + section + END + after
 
 
 def main():
     if not re.fullmatch(r"[A-Za-z0-9-]+", USER):
         raise ValueError("Invalid GitHub username.")
     queries = [
-        (f"is:pr is:merged is:public author:{USER}", "pr"),
-        (f"is:issue is:closed is:public reason:completed author:{USER}", "issue"),
-        (f"is:issue is:closed is:public reason:completed assignee:{USER}", "issue"),
+        (f"is:pr is:merged is:public author:{USER} merged:>={CUTOFF.isoformat()}", "pr"),
+        (f"is:issue is:closed is:public reason:completed author:{USER} closed:>={CUTOFF.isoformat()}", "issue"),
+        (f"is:issue is:closed is:public reason:completed assignee:{USER} closed:>={CUTOFF.isoformat()}", "issue"),
     ]
     items = []
     for query, kind in queries:

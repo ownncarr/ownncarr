@@ -16,20 +16,10 @@ I'm particularly interested in taking research ideas beyond notebooks and turnin
 
 <sub>Outside of that, I probably spend too much time overthinking variable names.</sub>
 
-## Open source contributions
-
 <!-- OSS-TRACKER:START -->
-**2** external repositories &nbsp; · &nbsp; **4** merged pull requests &nbsp; · &nbsp; **4** completed issues
-
-| Repository | Merged PRs | Completed issues | Recent work |
-| :--- | ---: | ---: | :--- |
-| [AdvaitSamant/EpochNexus](https://github.com/AdvaitSamant/EpochNexus) | 3 | 4 | [PR #13](https://github.com/AdvaitSamant/EpochNexus/pull/13) · [Issue #11](https://github.com/AdvaitSamant/EpochNexus/issues/11) · [Issue #9](https://github.com/AdvaitSamant/EpochNexus/issues/9) · [PR #8](https://github.com/AdvaitSamant/EpochNexus/pull/8) |
-| [AayushSanklecha/worker_activity_detection](https://github.com/AayushSanklecha/worker_activity_detection) | 1 | 0 | [PR #1](https://github.com/AayushSanklecha/worker_activity_detection/pull/1) |
-
-<sub>Automatically updated daily. Public repositories outside my own account only. Issues are those I authored or was assigned to and that were closed as completed; this does not necessarily mean I personally implemented the fix.</sub>
 <!-- OSS-TRACKER:END -->
 
-## Selected projects
+## Recent projects
 
 <table>
 <tr>
