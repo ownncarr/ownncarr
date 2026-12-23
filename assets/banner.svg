@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Onkar Belure</title>
+  <desc id="desc">Software engineering, machine intelligence and infrastructure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111c2c"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6ed9c2"/><stop offset=".55" stop-color="#91a7fa"/><stop offset="1" stop-color="#e6b878"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bb3d5" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#bg)" stroke="#36465e" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="296" rx="19" fill="url(#grid)"/>
+  <path d="M45 3H1155" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="58" y="58" fill="#8ea5c0" font-size="16" font-weight="600" letter-spacing="3">SOFTWARE ENGINEERING / AI SYSTEMS</text>
+    <text x="54" y="143" fill="#f2f5fc" font-size="72" font-weight="700" letter-spacing="-2">Onkar Belure</text>
+    <text x="59" y="186" fill="#b8c7db" font-size="22">Building at the intersection of intelligence and infrastructure.</text>
+    <circle cx="65" cy="247" r="5" fill="#6ed9c2"/>
+    <text x="80" y="253" fill="#b8c7db" font-size="17">Pune, India</text>
+    <text x="231" y="253" fill="#677c97" font-size="17">/</text>
+    <text x="252" y="253" fill="#b8c7db" font-size="17">@ownncarr</text>
+  </g>
+  <g transform="translate(875 34)" fill="none" stroke-linejoin="round">
+    <path d="M34 74L120 25 206 74v98l-86 49-86-49z" stroke="#455a78" stroke-width="1.5"/>
+    <path d="M34 74l86 50 86-50M120 124v97M120 25v50M34 172l47-27m125 27-47-27" stroke="#455a78" stroke-width="1.5"/>
+    <path d="M120 75l43 25v49l-43 25-43-25v-49z" fill="#16283d" stroke="#6ed9c2" stroke-width="2.5"/>
+    <path d="M77 100l43 25 43-25M120 125v49" stroke="#6ed9c2" stroke-width="2"/>
+    <path d="M120 25h65l51 30M34 74H3v64M206 172h32v35" stroke="#91a7fa" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <circle cx="120" cy="25" r="5" fill="#91a7fa"/><circle cx="34" cy="74" r="5" fill="#91a7fa"/><circle cx="206" cy="74" r="5" fill="#e6b878"/><circle cx="206" cy="172" r="5" fill="#e6b878"/><circle cx="120" cy="221" r="5" fill="#6ed9c2"/><circle cx="34" cy="172" r="5" fill="#6ed9c2"/>
+    <circle cx="120" cy="125" r="5" fill="#f2f5fc"/>
+  </g>
+</svg>
