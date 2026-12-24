@@ -76,56 +76,97 @@ def normalize(item, kind):
     number = int(parts[3])
     if not NAME_PATTERN.fullmatch(repo) or number <= 0:
         raise ValueError("Unexpected repository or item number")
-    expected_path = "pull" if kind == "pr" else "issues"
+    expected_path = "pull" if kind in ("pr", "open_pr") else "issues"
     if parts[2] != expected_path:
         raise ValueError("Unexpected GitHub item type")
     if repo.split("/")[0].lower() == USER.lower():
         return None
     if kind == "pr":
         when = item["pull_request"].get("merged_at") or item.get("closed_at")
-    else:
-        if item.get("state_reason") not in (None, "completed"):
+    elif kind == "open_pr":
+        if item.get("state") != "open" or item["pull_request"].get("merged_at"):
+            return None
+        when = item.get("created_at")
+    elif kind == "open_issue":
+        if item.get("state") != "open":
+            return None
+        when = item.get("created_at")
+    elif kind == "closed_issue":
+        if item.get("state") != "closed":
             return None
         when = item.get("closed_at")
+    else:
+        raise ValueError("Unknown contribution type")
     if not when:
-        raise ValueError("Missing contribution completion date; preserving README.")
+        raise ValueError("Missing contribution date; preserving README.")
     if date.fromisoformat(when[:10]) < CUTOFF:
         return None
     return {"repo": repo, "number": number,
             "url": f"https://github.com/{repo}/{expected_path}/{number}",
-            "kind": kind, "when": when or ""}
+            "kind": kind, "when": when or "", "draft": bool(item.get("draft")),
+            "state_reason": item.get("state_reason")}
 
 
 def render(items):
-    unique = {(i["repo"].lower(), i["kind"], i["number"]): i
-              for i in items if i is not None}
+    # Items can change state during searches. Prefer merged/closed over open.
+    unique = {}
+    for i in items:
+        if i is None:
+            continue
+        key = (i["repo"].lower(), "issue" if i["kind"] in ("open_issue", "closed_issue") else "pr", i["number"])
+        if key not in unique or i["kind"] in ("pr", "closed_issue"):
+            unique[key] = i
     groups = defaultdict(list)
     for i in unique.values():
-        groups[i["repo"]].append(i)
-    prs = sum(i["kind"] == "pr" for i in unique.values())
-    issues = len(unique) - prs
+        groups[i["repo"].lower()].append(i)
     if not groups:
         return ""
+    opened = sum(i["kind"] == "open_pr" for i in unique.values())
+    merged = sum(i["kind"] == "pr" for i in unique.values())
+    open_issues = sum(i["kind"] == "open_issue" for i in unique.values())
+    closed_issues = sum(i["kind"] == "closed_issue" for i in unique.values())
     rows = ["## Open source contributions", "",
             f"**{len(groups)}** external repositories &nbsp; · &nbsp; "
-            f"**{prs}** merged pull requests &nbsp; · &nbsp; "
-            f"**{issues}** completed issues", ""]
-    if groups:
-        rows.extend(["| Repository | Merged PRs | Completed issues | Recent work |",
-                     "| :--- | ---: | ---: | :--- |"])
-        for repo, entries in sorted(groups.items(),
-            key=lambda pair: (-sum(i["kind"] == "pr" for i in pair[1]),
-                              -len(pair[1]), pair[0].lower())):
-            entries.sort(key=lambda i: (i["when"], i["number"]), reverse=True)
-            links = " · ".join(
-                f"[{'PR' if i['kind'] == 'pr' else 'Issue'} #{i['number']}]({i['url']})"
-                for i in entries[:4])
-            pr_count = sum(i["kind"] == "pr" for i in entries)
-            rows.append(f"| [{repo}](https://github.com/{repo}) | {pr_count} | "
-                        f"{len(entries) - pr_count} | {links} |")
-    rows.extend(["", "<sub>Automatically updated daily. Contributions completed since December 1, 2026 (UTC), in public repositories outside my own account only. "
-                 "Issues are those I authored or was assigned to and that were closed as completed; "
-                 "this does not necessarily mean I personally implemented the fix.</sub>"])
+            f"**{opened}** open PRs &nbsp; · &nbsp; "
+            f"**{merged}** merged PRs &nbsp; · &nbsp; "
+            f"**{open_issues}** open issues &nbsp; · &nbsp; "
+            f"**{closed_issues}** closed issues", "",
+            "| Repository | Open PRs | Merged PRs | Open issues | Closed issues | Recent work |",
+            "| :--- | ---: | ---: | ---: | ---: | :--- |"]
+    for _, entries in sorted(groups.items(),
+        key=lambda pair: (-sum(i["kind"] == "open_pr" for i in pair[1]),
+                          -sum(i["kind"] == "open_issue" for i in pair[1]),
+                          -sum(i["kind"] == "pr" for i in pair[1]),
+                          -len(pair[1]), pair[0])):
+        entries.sort(key=lambda i: (i["kind"] in ("open_pr", "open_issue"), i["when"], i["number"]),
+                     reverse=True)
+        repo = entries[0]["repo"]
+        links = []
+        for i in entries[:6]:
+            if i["kind"] == "open_pr":
+                label = "Draft PR" if i.get("draft") else "Open PR"
+            elif i["kind"] == "pr":
+                label = "Merged PR"
+            elif i["kind"] == "open_issue":
+                label = "Open issue"
+            elif i.get("state_reason") == "completed":
+                label = "Completed issue"
+            elif i.get("state_reason") == "not_planned":
+                label = "Not planned issue"
+            elif i.get("state_reason") == "duplicate":
+                label = "Duplicate issue"
+            else:
+                label = "Closed issue"
+            links.append(f"[{label} #{i['number']}]({i['url']})")
+        open_count = sum(i["kind"] == "open_pr" for i in entries)
+        merged_count = sum(i["kind"] == "pr" for i in entries)
+        open_issue_count = sum(i["kind"] == "open_issue" for i in entries)
+        closed_issue_count = sum(i["kind"] == "closed_issue" for i in entries)
+        rows.append(f"| [{repo}](https://github.com/{repo}) | {open_count} | "
+                    f"{merged_count} | {open_issue_count} | {closed_issue_count} | {' · '.join(links)} |")
+    rows.extend(["", "<sub>Automatically updated daily. Public repositories outside my account; "
+                 "open PRs and issues created, PRs merged, or issues closed since December 1, 2026 (UTC). "
+                 "Issues are those I authored or was assigned to; closure does not necessarily mean I fixed them.</sub>"])
     return "\n".join(rows)
 
 
@@ -144,13 +185,17 @@ def main():
     if not re.fullmatch(r"[A-Za-z0-9-]+", USER):
         raise ValueError("Invalid GitHub username.")
     queries = [
+        (f"is:pr is:open is:public author:{USER}", "open_pr"),
         (f"is:pr is:merged is:public author:{USER} merged:>={CUTOFF.isoformat()}", "pr"),
-        (f"is:issue is:closed is:public reason:completed author:{USER} closed:>={CUTOFF.isoformat()}", "issue"),
-        (f"is:issue is:closed is:public reason:completed assignee:{USER} closed:>={CUTOFF.isoformat()}", "issue"),
+        (f"is:issue is:open is:public author:{USER}", "open_issue"),
+        (f"is:issue is:open is:public assignee:{USER}", "open_issue"),
+        (f"is:issue is:closed is:public author:{USER} closed:>={CUTOFF.isoformat()}", "closed_issue"),
+        (f"is:issue is:closed is:public assignee:{USER} closed:>={CUTOFF.isoformat()}", "closed_issue"),
     ]
     items = []
     for query, kind in queries:
-        items.extend(normalize(i, kind) for i in search_all(query))
+        items.extend(normalize(i, kind) for i in search_all(
+            query, start=CUTOFF if kind in ("open_pr", "open_issue") else date(2008, 1, 1)))
     path = ROOT / "README.md"
     original = path.read_text(encoding="utf-8")
     updated = replace_section(original, render(items))
