@@ -19,12 +19,13 @@ I'm particularly interested in taking research ideas beyond notebooks and turnin
 <!-- OSS-TRACKER:START -->
 ## Open source contributions
 
-**2** external repositories &nbsp; · &nbsp; **2** open PRs &nbsp; · &nbsp; **0** merged PRs &nbsp; · &nbsp; **5** open issues &nbsp; · &nbsp; **0** closed issues
+**3** external repositories &nbsp; · &nbsp; **2** open PRs &nbsp; · &nbsp; **0** merged PRs &nbsp; · &nbsp; **6** open issues &nbsp; · &nbsp; **0** closed issues
 
 | Repository | Open PRs | Merged PRs | Open issues | Closed issues | Recent work |
 | :--- | ---: | ---: | ---: | ---: | :--- |
 | [mne-tools/mne-python](https://github.com/mne-tools/mne-python) | 2 | 0 | 2 | 0 | [Open PR #14778](https://github.com/mne-tools/mne-python/pull/14778) · [Open PR #14777](https://github.com/mne-tools/mne-python/pull/14777) · [Open issue #14776](https://github.com/mne-tools/mne-python/issues/14776) · [Open issue #14775](https://github.com/mne-tools/mne-python/issues/14775) |
 | [kubeflow/pipelines](https://github.com/kubeflow/pipelines) | 0 | 0 | 3 | 0 | [Open issue #16759](https://github.com/kubeflow/pipelines/issues/16759) · [Open issue #16758](https://github.com/kubeflow/pipelines/issues/16758) · [Open issue #16734](https://github.com/kubeflow/pipelines/issues/16734) |
+| [kornia/kornia](https://github.com/kornia/kornia) | 0 | 0 | 1 | 0 | [Open issue #7153](https://github.com/kornia/kornia/issues/7153) |
 
 <sub>Automatically updated daily. Public repositories outside my account; open PRs and issues created, PRs merged, or issues closed since December 1, 2026 (UTC). Issues are those I authored or was assigned to; closure does not necessarily mean I fixed them.</sub>
 <!-- OSS-TRACKER:END -->
