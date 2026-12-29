@@ -19,13 +19,14 @@ I'm particularly interested in taking research ideas beyond notebooks and turnin
 <!-- OSS-TRACKER:START -->
 ## Open source contributions
 
-**5** external repositories &nbsp; · &nbsp; **4** open PRs &nbsp; · &nbsp; **0** merged PRs &nbsp; · &nbsp; **14** open issues &nbsp; · &nbsp; **0** closed issues
+**6** external repositories &nbsp; · &nbsp; **4** open PRs &nbsp; · &nbsp; **0** merged PRs &nbsp; · &nbsp; **16** open issues &nbsp; · &nbsp; **0** closed issues
 
 | Repository | Open PRs | Merged PRs | Open issues | Closed issues | Recent work |
 | :--- | ---: | ---: | ---: | ---: | :--- |
 | [kornia/kornia](https://github.com/kornia/kornia) | 2 | 0 | 3 | 0 | [Draft PR #7221](https://github.com/kornia/kornia/pull/7221) · [Draft PR #7219](https://github.com/kornia/kornia/pull/7219) · [Open issue #7197](https://github.com/kornia/kornia/issues/7197) · [Open issue #7175](https://github.com/kornia/kornia/issues/7175) · [Open issue #7153](https://github.com/kornia/kornia/issues/7153) |
 | [mne-tools/mne-python](https://github.com/mne-tools/mne-python) | 2 | 0 | 3 | 0 | [Open issue #14798](https://github.com/mne-tools/mne-python/issues/14798) · [Open PR #14778](https://github.com/mne-tools/mne-python/pull/14778) · [Open PR #14777](https://github.com/mne-tools/mne-python/pull/14777) · [Open issue #14776](https://github.com/mne-tools/mne-python/issues/14776) · [Open issue #14775](https://github.com/mne-tools/mne-python/issues/14775) |
 | [kubeflow/pipelines](https://github.com/kubeflow/pipelines) | 0 | 0 | 4 | 0 | [Open issue #16874](https://github.com/kubeflow/pipelines/issues/16874) · [Open issue #16759](https://github.com/kubeflow/pipelines/issues/16759) · [Open issue #16758](https://github.com/kubeflow/pipelines/issues/16758) · [Open issue #16734](https://github.com/kubeflow/pipelines/issues/16734) |
+| [kserve/kserve](https://github.com/kserve/kserve) | 0 | 0 | 2 | 0 | [Open issue #7006](https://github.com/kserve/kserve/issues/7006) · [Open issue #7005](https://github.com/kserve/kserve/issues/7005) |
 | [mllam/neural-lam](https://github.com/mllam/neural-lam) | 0 | 0 | 2 | 0 | [Open issue #965](https://github.com/mllam/neural-lam/issues/965) · [Open issue #964](https://github.com/mllam/neural-lam/issues/964) |
 | [mofa-org/mofa](https://github.com/mofa-org/mofa) | 0 | 0 | 2 | 0 | [Open issue #1755](https://github.com/mofa-org/mofa/issues/1755) · [Open issue #1753](https://github.com/mofa-org/mofa/issues/1753) |
 
