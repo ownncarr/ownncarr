@@ -19,16 +19,18 @@ I'm particularly interested in taking research ideas beyond notebooks and turnin
 <!-- OSS-TRACKER:START -->
 ## Open source contributions
 
-**6** external repositories &nbsp; · &nbsp; **9** open PRs &nbsp; · &nbsp; **1** merged PRs &nbsp; · &nbsp; **16** open issues &nbsp; · &nbsp; **0** closed issues
+**8** external repositories &nbsp; · &nbsp; **10** open PRs &nbsp; · &nbsp; **1** merged PRs &nbsp; · &nbsp; **18** open issues &nbsp; · &nbsp; **0** closed issues
 
 | Repository | Open PRs | Merged PRs | Open issues | Closed issues | Recent work |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| [mne-tools/mne-python](https://github.com/mne-tools/mne-python) | 2 | 0 | 3 | 0 | [Open issue #14798](https://github.com/mne-tools/mne-python/issues/14798) · [Open PR #14778](https://github.com/mne-tools/mne-python/pull/14778) · [Open PR #14777](https://github.com/mne-tools/mne-python/pull/14777) · [Open issue #14776](https://github.com/mne-tools/mne-python/issues/14776) · [Open issue #14775](https://github.com/mne-tools/mne-python/issues/14775) |
+| [mne-tools/mne-python](https://github.com/mne-tools/mne-python) | 3 | 0 | 3 | 0 | [Draft PR #14838](https://github.com/mne-tools/mne-python/pull/14838) · [Open issue #14798](https://github.com/mne-tools/mne-python/issues/14798) · [Open PR #14778](https://github.com/mne-tools/mne-python/pull/14778) · [Open PR #14777](https://github.com/mne-tools/mne-python/pull/14777) · [Open issue #14776](https://github.com/mne-tools/mne-python/issues/14776) · [Open issue #14775](https://github.com/mne-tools/mne-python/issues/14775) |
 | [kserve/kserve](https://github.com/kserve/kserve) | 2 | 0 | 2 | 0 | [Draft PR #7028](https://github.com/kserve/kserve/pull/7028) · [Draft PR #7018](https://github.com/kserve/kserve/pull/7018) · [Open issue #7006](https://github.com/kserve/kserve/issues/7006) · [Open issue #7005](https://github.com/kserve/kserve/issues/7005) |
 | [mllam/neural-lam](https://github.com/mllam/neural-lam) | 2 | 0 | 2 | 0 | [Draft PR #979](https://github.com/mllam/neural-lam/pull/979) · [Draft PR #978](https://github.com/mllam/neural-lam/pull/978) · [Open issue #965](https://github.com/mllam/neural-lam/issues/965) · [Open issue #964](https://github.com/mllam/neural-lam/issues/964) |
 | [mofa-org/mofa](https://github.com/mofa-org/mofa) | 2 | 0 | 2 | 0 | [Draft PR #1764](https://github.com/mofa-org/mofa/pull/1764) · [Draft PR #1763](https://github.com/mofa-org/mofa/pull/1763) · [Open issue #1755](https://github.com/mofa-org/mofa/issues/1755) · [Open issue #1753](https://github.com/mofa-org/mofa/issues/1753) |
 | [kornia/kornia](https://github.com/kornia/kornia) | 1 | 1 | 3 | 0 | [Open PR #7219](https://github.com/kornia/kornia/pull/7219) · [Open issue #7197](https://github.com/kornia/kornia/issues/7197) · [Open issue #7175](https://github.com/kornia/kornia/issues/7175) · [Open issue #7153](https://github.com/kornia/kornia/issues/7153) · [Merged PR #7221](https://github.com/kornia/kornia/pull/7221) |
 | [kubeflow/pipelines](https://github.com/kubeflow/pipelines) | 0 | 0 | 4 | 0 | [Open issue #16874](https://github.com/kubeflow/pipelines/issues/16874) · [Open issue #16759](https://github.com/kubeflow/pipelines/issues/16759) · [Open issue #16758](https://github.com/kubeflow/pipelines/issues/16758) · [Open issue #16734](https://github.com/kubeflow/pipelines/issues/16734) |
+| [drasi-project/drasi-core](https://github.com/drasi-project/drasi-core) | 0 | 0 | 1 | 0 | [Open issue #1086](https://github.com/drasi-project/drasi-core/issues/1086) |
+| [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) | 0 | 0 | 1 | 0 | [Open issue #15383](https://github.com/kgateway-dev/kgateway/issues/15383) |
 
 <sub>Automatically updated daily. Public repositories outside my account; open PRs and issues created, PRs merged, or issues closed since December 1, 2026 (UTC). Issues are those I authored or was assigned to; closure does not necessarily mean I fixed them.</sub>
 <!-- OSS-TRACKER:END -->
