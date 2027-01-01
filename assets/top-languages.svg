@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-labelledby="title desc">
 <title id="title">Repository languages</title>
-<desc id="desc">Language shares by bytes, including all detected languages in the denominator. C++: 5866 bytes; CMake: 375 bytes; CSS: 269106 bytes; HTML: 79104 bytes; JavaScript: 124518 bytes; Jupyter Notebook: 7158333 bytes; Kotlin: 1005 bytes; Python: 13915287 bytes; Shell: 8802 bytes; TypeScript: 1337174 bytes</desc>
+<desc id="desc">Language shares by bytes, including all detected languages in the denominator. C++: 5866 bytes; CMake: 375 bytes; CSS: 269106 bytes; HTML: 79104 bytes; JavaScript: 124518 bytes; Jupyter Notebook: 7158333 bytes; Kotlin: 1005 bytes; Python: 13925807 bytes; Shell: 8802 bytes; TypeScript: 1337174 bytes</desc>
 <rect x="1" y="1" width="478" height="268" rx="14" fill="#111c2c" stroke="#36465e"/>
 <path d="M22 1H458" stroke="#6ed9c2" stroke-width="2"/>
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
@@ -9,13 +9,13 @@
 <circle cx="29" cy="82" r="4" fill="#91a7fa"/>
 <text x="42" y="87" fill="#c9d5e5" font-size="14" >Python</text>
 <rect x="220" y="77" width="160" height="7" rx="3" fill="#263c50"/>
-<rect x="220" y="77" width="97.23" height="7" rx="3" fill="#91a7fa"/>
+<rect x="220" y="77" width="97.26" height="7" rx="3" fill="#91a7fa"/>
 <text x="454" y="87" fill="#c9d5e5" font-size="13" text-anchor="end">60.8%</text>
 <circle cx="29" cy="107" r="4" fill="#6ed9c2"/>
 <text x="42" y="112" fill="#c9d5e5" font-size="14" >Jupyter Notebook</text>
 <rect x="220" y="102" width="160" height="7" rx="3" fill="#263c50"/>
-<rect x="220" y="102" width="50.02" height="7" rx="3" fill="#6ed9c2"/>
-<text x="454" y="112" fill="#c9d5e5" font-size="13" text-anchor="end">31.3%</text>
+<rect x="220" y="102" width="49.99" height="7" rx="3" fill="#6ed9c2"/>
+<text x="454" y="112" fill="#c9d5e5" font-size="13" text-anchor="end">31.2%</text>
 <circle cx="29" cy="132" r="4" fill="#e6b878"/>
 <text x="42" y="137" fill="#c9d5e5" font-size="14" >TypeScript</text>
 <rect x="220" y="127" width="160" height="7" rx="3" fill="#263c50"/>
@@ -36,6 +36,6 @@
 <rect x="220" y="202" width="160" height="7" rx="3" fill="#263c50"/>
 <rect x="220" y="202" width="0.55" height="7" rx="3" fill="#f2a6b3"/>
 <text x="454" y="212" fill="#c9d5e5" font-size="13" text-anchor="end">0.3%</text>
-<text x="24" y="249" fill="#8ea5c0" font-size="11" >Updated 2027-01-01 10:44 UTC</text>
+<text x="24" y="249" fill="#8ea5c0" font-size="11" >Updated 2027-01-01 11:26 UTC</text>
 </g>
 </svg>

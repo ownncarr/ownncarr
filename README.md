@@ -19,9 +19,9 @@ I'm particularly interested in taking research ideas beyond notebooks and turnin
 <!-- OSS-TRACKER:START -->
 ## Open source contributions
 
-<sub>Last checked: 2027-01-01 10:44 UTC · Scheduled hourly · [Workflow runs](https://github.com/ownncarr/ownncarr/actions/workflows/oss-tracker.yml)</sub>
+<sub>Last checked: 2027-01-01 11:26 UTC · Scheduled hourly · [Workflow runs](https://github.com/ownncarr/ownncarr/actions/workflows/oss-tracker.yml)</sub>
 
-**9** external repositories &nbsp; · &nbsp; **10** open PRs &nbsp; · &nbsp; **1** merged PRs &nbsp; · &nbsp; **19** open issues &nbsp; · &nbsp; **0** closed issues
+**9** external repositories &nbsp; · &nbsp; **9** open PRs &nbsp; · &nbsp; **2** merged PRs &nbsp; · &nbsp; **18** open issues &nbsp; · &nbsp; **1** closed issues
 
 | Repository | Open PRs | Merged PRs | Open issues | Closed issues | Recent work |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -29,8 +29,8 @@ I'm particularly interested in taking research ideas beyond notebooks and turnin
 | [kserve/kserve](https://github.com/kserve/kserve) | 2 | 0 | 2 | 0 | [Draft PR #7028](https://github.com/kserve/kserve/pull/7028) · [Draft PR #7018](https://github.com/kserve/kserve/pull/7018) · [Open issue #7006](https://github.com/kserve/kserve/issues/7006) · [Open issue #7005](https://github.com/kserve/kserve/issues/7005) |
 | [mllam/neural-lam](https://github.com/mllam/neural-lam) | 2 | 0 | 2 | 0 | [Draft PR #979](https://github.com/mllam/neural-lam/pull/979) · [Draft PR #978](https://github.com/mllam/neural-lam/pull/978) · [Open issue #965](https://github.com/mllam/neural-lam/issues/965) · [Open issue #964](https://github.com/mllam/neural-lam/issues/964) |
 | [mofa-org/mofa](https://github.com/mofa-org/mofa) | 2 | 0 | 2 | 0 | [Draft PR #1764](https://github.com/mofa-org/mofa/pull/1764) · [Draft PR #1763](https://github.com/mofa-org/mofa/pull/1763) · [Open issue #1755](https://github.com/mofa-org/mofa/issues/1755) · [Open issue #1753](https://github.com/mofa-org/mofa/issues/1753) |
-| [kornia/kornia](https://github.com/kornia/kornia) | 1 | 1 | 3 | 0 | [Open PR #7219](https://github.com/kornia/kornia/pull/7219) · [Open issue #7197](https://github.com/kornia/kornia/issues/7197) · [Open issue #7175](https://github.com/kornia/kornia/issues/7175) · [Open issue #7153](https://github.com/kornia/kornia/issues/7153) · [Merged PR #7221](https://github.com/kornia/kornia/pull/7221) |
 | [kubeflow/pipelines](https://github.com/kubeflow/pipelines) | 0 | 0 | 4 | 0 | [Open issue #16874](https://github.com/kubeflow/pipelines/issues/16874) · [Open issue #16759](https://github.com/kubeflow/pipelines/issues/16759) · [Open issue #16758](https://github.com/kubeflow/pipelines/issues/16758) · [Open issue #16734](https://github.com/kubeflow/pipelines/issues/16734) |
+| [kornia/kornia](https://github.com/kornia/kornia) | 0 | 2 | 2 | 1 | [Open issue #7197](https://github.com/kornia/kornia/issues/7197) · [Open issue #7153](https://github.com/kornia/kornia/issues/7153) · [Completed issue #7175](https://github.com/kornia/kornia/issues/7175) · [Merged PR #7219](https://github.com/kornia/kornia/pull/7219) · [Merged PR #7221](https://github.com/kornia/kornia/pull/7221) |
 | [drasi-project/drasi-core](https://github.com/drasi-project/drasi-core) | 0 | 0 | 1 | 0 | [Open issue #1086](https://github.com/drasi-project/drasi-core/issues/1086) |
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) | 0 | 0 | 1 | 0 | [Open issue #15383](https://github.com/kgateway-dev/kgateway/issues/15383) |
 | [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 0 | 0 | 1 | 0 | [Open issue #5958](https://github.com/WasmEdge/WasmEdge/issues/5958) |
