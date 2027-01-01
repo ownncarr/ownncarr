@@ -19,7 +19,9 @@ I'm particularly interested in taking research ideas beyond notebooks and turnin
 <!-- OSS-TRACKER:START -->
 ## Open source contributions
 
-**8** external repositories &nbsp; · &nbsp; **10** open PRs &nbsp; · &nbsp; **1** merged PRs &nbsp; · &nbsp; **18** open issues &nbsp; · &nbsp; **0** closed issues
+<sub>Last checked: 2027-01-01 10:39 UTC · Scheduled hourly · [Workflow runs](https://github.com/ownncarr/ownncarr/actions/workflows/oss-tracker.yml)</sub>
+
+**9** external repositories &nbsp; · &nbsp; **10** open PRs &nbsp; · &nbsp; **1** merged PRs &nbsp; · &nbsp; **19** open issues &nbsp; · &nbsp; **0** closed issues
 
 | Repository | Open PRs | Merged PRs | Open issues | Closed issues | Recent work |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -31,8 +33,9 @@ I'm particularly interested in taking research ideas beyond notebooks and turnin
 | [kubeflow/pipelines](https://github.com/kubeflow/pipelines) | 0 | 0 | 4 | 0 | [Open issue #16874](https://github.com/kubeflow/pipelines/issues/16874) · [Open issue #16759](https://github.com/kubeflow/pipelines/issues/16759) · [Open issue #16758](https://github.com/kubeflow/pipelines/issues/16758) · [Open issue #16734](https://github.com/kubeflow/pipelines/issues/16734) |
 | [drasi-project/drasi-core](https://github.com/drasi-project/drasi-core) | 0 | 0 | 1 | 0 | [Open issue #1086](https://github.com/drasi-project/drasi-core/issues/1086) |
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) | 0 | 0 | 1 | 0 | [Open issue #15383](https://github.com/kgateway-dev/kgateway/issues/15383) |
+| [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 0 | 0 | 1 | 0 | [Open issue #5958](https://github.com/WasmEdge/WasmEdge/issues/5958) |
 
-<sub>Automatically updated daily. Public repositories outside my account; open PRs and issues created, PRs merged, or issues closed since December 1, 2026 (UTC). Issues are those I authored or was assigned to; closure does not necessarily mean I fixed them.</sub>
+<sub>Public repositories outside my account; open PRs and issues created, PRs merged, or issues closed since December 1, 2026 (UTC). Issues are those I authored or was assigned to; closure does not necessarily mean I fixed them.</sub>
 <!-- OSS-TRACKER:END -->
 
 ## Recent projects
@@ -76,9 +79,11 @@ Exploring privacy-preserving collaborative learning for lung cancer detection.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ownncarr&amp;show_icons=true&amp;hide_border=true&amp;bg_color=111c2c&amp;title_color=91a7fa&amp;text_color=c9d5e5&amp;icon_color=6ed9c2&amp;rank_icon=github" alt="GitHub statistics" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ownncarr&amp;layout=compact&amp;hide_border=true&amp;bg_color=111c2c&amp;title_color=91a7fa&amp;text_color=c9d5e5" alt="Repository languages" height="165"/>
+  <img src="assets/github-stats.svg" alt="GitHub statistics" width="48%"/>
+  <img src="assets/top-languages.svg" alt="Repository languages" width="48%"/>
 </p>
+
+<sub>Public GitHub data, refreshed on the hourly schedule. Stars and languages cover my own repositories, excluding forks; language shares measure code bytes. Commit search covers the past 365 days and can differ from the contribution calendar. Pull request and issue totals are all time.</sub>
 
 ---
 
